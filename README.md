@@ -159,9 +159,10 @@ The score is intended as a resume-quality indicator for educational and portfoli
 
 ## 👩‍💻 Author
 
-**Raunak Kumari**
+**ESHU SHARMA**
 
-GitHub: https://github.com/kumariraunak-creator
+GitHub: https://github.com/eshusharma7
+
 
 ## ⭐ Support
 
